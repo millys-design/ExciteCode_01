@@ -1,41 +1,20 @@
-# OSごとの不要ファイル
+# --- OS 由来 ---
 .DS_Store
 Thumbs.db
+Icon?
 
-# Node.js 依存パッケージ
-node_modules/
+# --- エディタ/ツール 由来 ---
+.vscode/
+.cursor/
 
-# ビルドや一時ファイル
-dist/
-build/
-tmp/
-temp/
+# --- ログなど ---
 *.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
 
-# 環境変数ファイル
+# --- 環境変数（今は不要でも保険で） ---
 .env
 .env.local
 .env.*.local
 
-# エディタ関連
-.vscode/
-.cursor/
-
-# その他キャッシュ
-.cache/
-.next/
-out/
-
-# テストやカバレッジ
-coverage/
-*.lcov
-
-# Mac Finderの属性ファイル
-Icon?
-
-# ロックファイル（必要に応じて管理から外す）
-# package-lock.json
-# yarn.lock
+# --- 一時ディレクトリ（念のため） ---
+tmp/
+temp/
